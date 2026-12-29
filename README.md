@@ -2,7 +2,7 @@
  
 CS @ Cornell, minoring in Artificial Intelligence and Law & Society. I focus on product development and ML pipelines.
  
-Currently leading Mavuno at Hack4Impact and exploring coding harnesses.
+Currently leading Mavuno at Hack4Impact and building with T3 Code!
  
 ## Reach Me
  
