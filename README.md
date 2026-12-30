@@ -1,8 +1,12 @@
+<img src="./banner.jpg" alt="A crowd of silly cartoon hamsters under a starry night sky" width="100%">
+
 ## Hello, I'm Andrew Zhang
  
 CS @ Cornell, minoring in Artificial Intelligence and Law & Society. I focus on product development and ML pipelines.
  
 Currently leading Mavuno at Hack4Impact and building with T3 Code!
+
+🐹 Come check out my website: **[andrewzhang.app](https://andrewzhang.app)**!
  
 ## Reach Me
  
